@@ -1,0 +1,8 @@
+websockets
+requests
+pandas
+numpy
+python-telegram-bot==13.15
+openai
+schedule
+ta
